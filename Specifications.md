@@ -1,3 +1,19 @@
+# Platform
+
+* Name: D-Link DIR-882 A1
+* FCC: [KA2IR882A1](https://fcc.io/KA2/IR882A1)
+* IC: [4216A-IR882A1](https://industrycanada.co/4216A-IR882A1)
+* Board: AP-MTKH7
+* Series: AC2600
+* CPU: MediaTek MT7621A, 2x880 MHz
+* ROM: 16 MB, Macronix MX25L12805D
+* RAM: 128 MB, Nanya NT5CC64M16GP-DI
+* ETH: MediaTek MT7621A, 1x GBit WAN, 4x GBit LAN
+* USB: 1x USB 3.0, 1x USB 2.0
+* WLAN: MT7615N, 2.4 GHz @ 802.11b/g/n, 5 GHz @ 802.11a/n/ac
+
+
+
 # DD-WRT Data
 
 ```
